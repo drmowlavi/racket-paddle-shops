@@ -1,5 +1,3 @@
-Independent U.S. racket and paddle shops.
+The shop list is an Excel workbook named independent-racket-and-paddle-shops.xlsx.
 
-Download the Excel worksheet: [independent-racket-and-paddle-shops.xls](independent-racket-and-paddle-shops.xls)
-
-The sheet columns start with name, phone number, email, and contact person. A blank cell means that detail was not published. Filter the Both confirmed column to Yes for shops confirmed to sell both rackets and paddles.
+Open the Contact list sheet. Columns are name, phone number, email, contact person, city, state, street, website, and whether the shop sells both rackets and paddles. Research notes are on the second sheet.
